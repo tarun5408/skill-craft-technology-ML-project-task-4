@@ -1,1 +1,1 @@
-# Sct_ML_4
+# Skill Craft technology Task 4 Hand Gesture Detection
